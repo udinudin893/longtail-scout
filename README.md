@@ -13,6 +13,8 @@ carries its source endpoint and fetch time**. No invented figures, ever.
 Built for the CoinGecko × Superteam *Long Tail: AI Agents with CoinGecko
 Data* track (Dec 2026).
 
+▶️ **Watch the demo:** https://youtu.be/xzRw2NAUdQ8
+
 ![Dashboard](docs/dashboard.png)
 ![Terminal screen](docs/terminal.png)
 ![Memo](docs/memo.png)
@@ -118,6 +120,8 @@ scout/web.py         zero-dependency dashboard (stdlib http.server)
 
 ## Demo video
 
-94-second walkthrough: [`docs/demo.mp4`](docs/demo.mp4) (public YouTube link added at submission).
+▶️ **94-second walkthrough on YouTube: https://youtu.be/xzRw2NAUdQ8**
+
+Also in-repo: [`docs/demo.mp4`](docs/demo.mp4).
 
 MIT License. Data by [CoinGecko API](https://www.coingecko.com/en/api).
